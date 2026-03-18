@@ -1,0 +1,17 @@
+target/
+**/target/
+
+# Rustfmt backups
+**/*.rs.bk
+
+# macOS
+.DS_Store
+
+# Editors
+.idea/
+.vscode/
+
+# Local environment files
+.env
+.env.*
+!.env.example
