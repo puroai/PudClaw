@@ -1,0 +1,25 @@
+[package]
+name = "opencompany-core"
+edition.workspace = true
+version.workspace = true
+publish.workspace = true
+
+[dependencies]
+async-trait = "0.1"
+bytes = "1"
+chrono = { version = "0.4", features = ["serde"] }
+futures = "0.3"
+http = "1"
+provider = { path = "../provider" }
+rmcp_reqwest = { package = "reqwest", version = "0.13.2", default-features = false, features = ["json", "rustls"] }
+rmcp = { version = "1.2.0", default-features = false, features = ["client", "transport-child-process", "transport-streamable-http-client-reqwest"] }
+rusqlite.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror = "2"
+tokio.workspace = true
+utils = { path = "../utils" }
+
+[dev-dependencies]
+rmcp = { version = "1.2.0", default-features = false, features = ["client", "server", "macros", "transport-async-rw"] }
+schemars = "1.2.1"

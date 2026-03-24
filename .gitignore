@@ -15,3 +15,13 @@ target/
 .env
 .env.*
 !.env.example
+
+# Local agent config
+/config.json
+/example/config.json
+
+# Local runtime data
+/.opencompany/
+*.db
+*.sqlite
+*.sqlite3

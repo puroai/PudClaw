@@ -1,0 +1,8 @@
+[package]
+name = "opencompany-tools"
+edition.workspace = true
+version.workspace = true
+publish.workspace = true
+
+[dependencies]
+opencompany-extensions = { path = "../extensions" }
